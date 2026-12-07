@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T01:04:00Z",
+  "updated": "2026-12-08T01:14:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -29,6 +29,20 @@
       "version": "0.2.0",
       "kotone": ">=0.2",
       "tags": ["obs", "recording", "streaming", "replay"]
+    },
+    {
+      "id": "bilibili-live",
+      "name": "B站直播副驾",
+      "description": "连接 B站直播间，实时接收弹幕、醒目留言、礼物与上舰事件，支持播报、点歌联动与自动发弹幕回复",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/bilibili-live",
+      "repo": "https://github.com/l1veIn/kotone-plugin-bilibili-live",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-bilibili-live",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-bilibili-live/releases/download/v0.2.0/bilibili-live-0.2.0.zip",
+      "sha256": "a0a14b526399c63c9e111c6d5a97bb802cfd656d8fe085eca4f7fd0fbae6481f",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": ["bilibili", "live", "danmaku", "superchat"]
     }
   ]
 }
