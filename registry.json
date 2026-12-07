@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T00:45:00Z",
+  "updated": "2026-12-08T01:04:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -15,6 +15,20 @@
       "version": "0.2.0",
       "kotone": ">=0.2",
       "tags": ["steam", "game"]
+    },
+    {
+      "id": "obs",
+      "name": "OBS 控台",
+      "description": "连接本机 OBS Studio（obs-websocket v5）：切场景、开停录屏与推流、保存高光回放",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/obs",
+      "repo": "https://github.com/l1veIn/kotone-plugin-obs",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-obs",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-obs/releases/download/v0.2.0/obs-0.2.0.zip",
+      "sha256": "e2b0b8c7477e31bac0f00ff01f9b33f32bf9a9637030bb261c2cf8b337b9a19a",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": ["obs", "recording", "streaming", "replay"]
     }
   ]
 }
