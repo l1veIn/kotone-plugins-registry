@@ -10,6 +10,8 @@
       "npm": "@kotone-plugins/steam",
       "repo": "https://github.com/l1veIn/kotone-plugin-steam",
       "homepage": "https://github.com/l1veIn/kotone-plugin-steam",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-steam/releases/download/v0.2.0/steam-0.2.0.zip",
+      "sha256": "a70f831dae4b8ac4d2022af8f864dc70cbf49980110b0be3486172969d52ca4f",
       "version": "0.2.0",
       "kotone": ">=0.2",
       "tags": ["steam", "game"]
