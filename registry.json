@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updated": "2026-12-08T00:45:00Z",
+  "plugins": [
+    {
+      "id": "steam",
+      "name": "Steam",
+      "description": "只读本机 Steam 文件：已装游戏、游玩时长、最近玩与最近解锁成就",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/steam",
+      "repo": "https://github.com/l1veIn/kotone-plugin-steam",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-steam",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": ["steam", "game"]
+    }
+  ]
+}
