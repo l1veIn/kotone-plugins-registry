@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T10:48:00Z",
+  "updated": "2026-12-08T11:23:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -113,6 +113,20 @@
       "version": "0.2.0",
       "kotone": ">=0.2",
       "tags": ["diagnostics", "audio", "display", "network", "forensics"]
+    },
+    {
+      "id": "jev",
+      "name": "Jev 决策引擎",
+      "description": "接入 TypeSafe AI Jev System-1 超快智能决策模型，提供毫秒级选项决策、布尔判断、连续打分与主动陪伴时机门控",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/jev",
+      "repo": "https://github.com/l1veIn/kotone-plugin-jev",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-jev",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-jev/releases/download/v0.2.0/jev-0.2.0.zip",
+      "sha256": "439c54849ad72f1d8e8f2f936eb3fbcd0906ab45431350a001f197e97fa4dc7f",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": ["jev", "decision", "proactive", "system1", "ai"]
     }
   ]
 }
