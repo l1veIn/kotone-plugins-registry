@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T11:57:00Z",
+  "updated": "2026-12-08T10:48:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -43,6 +43,76 @@
       "version": "0.2.1",
       "kotone": ">=0.2",
       "tags": ["bilibili", "live", "danmaku", "superchat"]
+    },
+    {
+      "id": "notify",
+      "name": "跨端手机提醒",
+      "description": "将游戏状态、战绩摘要与重要事件通过 Bark、飞书、钉钉、Telegram、Server酱或自定义 Webhook 转发到手机与群聊",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/notify",
+      "repo": "https://github.com/l1veIn/kotone-plugin-notify",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-notify",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-notify/releases/download/v0.2.0/notify-0.2.0.zip",
+      "sha256": "d3418854e5a923725dba1d57b62a02e6e8b534e5bd3b944f0bb2158512acb226",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": ["notify", "webhook", "bark", "telegram", "feishu", "dingtalk"]
+    },
+    {
+      "id": "peripheral-battery",
+      "name": "无线外设电量",
+      "description": "纯用户态监测无线鼠标、耳机、手柄（Xbox / DualSense / DualShock 4）、蓝牙设备与系统电池电量，提供低电量提醒与赛后充电提示",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/peripheral-battery",
+      "repo": "https://github.com/l1veIn/kotone-plugin-peripheral-battery",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-peripheral-battery",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-peripheral-battery/releases/download/v0.2.0/peripheral-battery-0.2.0.zip",
+      "sha256": "d9b0fcb68bc41989c5e25f74a4ef5a22e316a1ae6e0d9f3feebafd82579fe14c",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": ["battery", "peripheral", "mouse", "headset", "controller", "bluetooth"]
+    },
+    {
+      "id": "heartrate",
+      "name": "心率感应",
+      "description": "双通道实时心率感应（Windows 原生低功耗蓝牙心率带 GATT 0x180D/0x2A37 与本机 HTTP 接收），追踪心率区间、骤升波动与持续高心率",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/heartrate",
+      "repo": "https://github.com/l1veIn/kotone-plugin-heartrate",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-heartrate",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-heartrate/releases/download/v0.2.0/heartrate-0.2.0.zip",
+      "sha256": "21f76e7a9fb7aae4e3709f994d586e73d673fbd1bfb5f562bb392e6fa69cbaea",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": ["heartrate", "ble", "gatt", "biometrics", "health"]
+    },
+    {
+      "id": "save-vault",
+      "name": "存档时间机",
+      "description": "单机游戏存档自动快照、运行期写入边缘监听、坏档/空档/体积骤降异常检测与带防覆盖保险的 100% 可逆安全回滚",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/save-vault",
+      "repo": "https://github.com/l1veIn/kotone-plugin-save-vault",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-save-vault",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-save-vault/releases/download/v0.2.0/save-vault-0.2.0.zip",
+      "sha256": "bb8106c762ff1017ce00758c940fd80435f30cdfa0137641947ca5ee045edcb7",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": ["save", "backup", "snapshot", "restore", "ludusavi"]
+    },
+    {
+      "id": "rig-check",
+      "name": "游戏整备体检",
+      "description": "纯用户态开局整备体检：高刷屏降频检查与一键恢复、电源计划、鼠标加速/粘滞键/手柄漂移、蓝牙 HFP 音质降级检测、应用进程音量与默认设备切换、网关延时与代理冲突、焦点劫持追踪及系统崩溃取证",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/rig-check",
+      "repo": "https://github.com/l1veIn/kotone-plugin-rig-check",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-rig-check",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-rig-check/releases/download/v0.2.0/rig-check-0.2.0.zip",
+      "sha256": "1ad066626843016154363d770eac11607949659d54462345f177ac3d25077e80",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": ["diagnostics", "audio", "display", "network", "forensics"]
     }
   ]
 }
