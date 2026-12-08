@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T01:14:00Z",
+  "updated": "2026-12-08T11:57:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -24,9 +24,9 @@
       "npm": "@kotone-plugins/obs",
       "repo": "https://github.com/l1veIn/kotone-plugin-obs",
       "homepage": "https://github.com/l1veIn/kotone-plugin-obs",
-      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-obs/releases/download/v0.2.0/obs-0.2.0.zip",
-      "sha256": "e2b0b8c7477e31bac0f00ff01f9b33f32bf9a9637030bb261c2cf8b337b9a19a",
-      "version": "0.2.0",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-obs/releases/download/v0.2.1/obs-0.2.1.zip",
+      "sha256": "c6a364eaf6e0ccd58473c7f3221d89d0aefbfa651b0af4e6b1b92fb912b5567c",
+      "version": "0.2.1",
       "kotone": ">=0.2",
       "tags": ["obs", "recording", "streaming", "replay"]
     },
@@ -38,9 +38,9 @@
       "npm": "@kotone-plugins/bilibili-live",
       "repo": "https://github.com/l1veIn/kotone-plugin-bilibili-live",
       "homepage": "https://github.com/l1veIn/kotone-plugin-bilibili-live",
-      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-bilibili-live/releases/download/v0.2.0/bilibili-live-0.2.0.zip",
-      "sha256": "a0a14b526399c63c9e111c6d5a97bb802cfd656d8fe085eca4f7fd0fbae6481f",
-      "version": "0.2.0",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-bilibili-live/releases/download/v0.2.1/bilibili-live-0.2.1.zip",
+      "sha256": "c698f77b18764a951f4ec5025ee276ca8c3e28f778676f23da78fb7f7cddada7",
+      "version": "0.2.1",
       "kotone": ">=0.2",
       "tags": ["bilibili", "live", "danmaku", "superchat"]
     }

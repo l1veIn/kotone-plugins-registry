@@ -1,6 +1,6 @@
 {
   "name": "@kotone-plugins/registry",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Official plugin market catalog index for Kotone (plugin standard 0.2)",
   "license": "MIT",
   "repository": {
