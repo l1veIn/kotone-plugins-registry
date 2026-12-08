@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="跨端手机提醒">
+  <title>跨端手机提醒</title>
+  <defs>
+    <linearGradient id="bg-notify" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#bg-notify)"/>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="11.5" fill="none" stroke="#fff" stroke-opacity=".18"/>
+  <path d="M24 11.5a1.5 1.5 0 0 1 1.5 1.5v.8a7.8 7.8 0 0 1 6.3 7.7v5.3l2.2 2.9a1.2 1.2 0 0 1-1 1.9H15a1.2 1.2 0 0 1-1-1.9l2.2-2.9v-5.3a7.8 7.8 0 0 1 6.3-7.7V13a1.5 1.5 0 0 1 1.5-1.5Z" fill="#ffffff"/>
+  <path d="M20.8 33.4a3.3 3.3 0 0 0 6.4 0" fill="#ffffff" fill-opacity=".9"/>
+  <path d="M34.5 13.5a5.5 5.5 0 0 1 2.2 2.2" fill="none" stroke="#ffffff" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="33.5" cy="15.5" r="4.8" fill="#2563eb"/>
+  <circle cx="33.5" cy="15.5" r="3.4" fill="#4ade80"/>
+</svg>

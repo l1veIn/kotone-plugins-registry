@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="存档时间机">
+  <title>存档时间机</title>
+  <defs>
+    <linearGradient id="bg-sv" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="55%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#3730a3"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#bg-sv)"/>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="11.5" fill="none" stroke="#fff" stroke-opacity=".18"/>
+  <path d="M13 21.5A11.5 11.5 0 1 1 16.5 33" fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round"/>
+  <path d="M10.5 17v5.5H16" fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24.5" cy="24" r="6.8" fill="#ffffff" fill-opacity=".18"/>
+  <path d="M24.5 19.2v5l3.6 2.2" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

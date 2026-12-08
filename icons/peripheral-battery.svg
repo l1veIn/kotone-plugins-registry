@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="无线外设电量">
+  <title>无线外设电量</title>
+  <defs>
+    <linearGradient id="bg-bat" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="55%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#bg-bat)"/>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="11.5" fill="none" stroke="#fff" stroke-opacity=".18"/>
+  <path d="M18 16.5a8.5 8.5 0 0 1 12 0" fill="none" stroke="#ffffff" stroke-opacity=".65" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M20.8 19.3a4.6 4.6 0 0 1 6.4 0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="10.5" y="23.5" width="24" height="14" rx="3.5" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+  <rect x="35.8" y="27.5" width="2.8" height="6" rx="1.4" fill="#ffffff"/>
+  <rect x="14" y="27" width="11" height="7" rx="1.5" fill="#ffffff"/>
+  <rect x="27" y="27" width="4" height="7" rx="1.5" fill="#ffffff" fill-opacity=".42"/>
+</svg>
