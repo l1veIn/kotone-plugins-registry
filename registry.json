@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T09:36:36Z",
+  "updated": "2026-12-10T11:27:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -68,9 +68,9 @@
       "npm": "@kotone-plugins/notify",
       "repo": "https://github.com/l1veIn/kotone-plugin-notify",
       "homepage": "https://github.com/l1veIn/kotone-plugin-notify",
-      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-notify/releases/download/v0.2.0/notify-0.2.0.zip",
-      "sha256": "d3418854e5a923725dba1d57b62a02e6e8b534e5bd3b944f0bb2158512acb226",
-      "version": "0.2.0",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-notify/releases/download/v0.2.1/notify-0.2.1.zip",
+      "sha256": "352949569267e201952217e524c3823cec693206367f3cc7c41d615398b74b86",
+      "version": "0.2.1",
       "kotone": ">=0.2",
       "tags": [
         "notify",
