@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T09:02:00Z",
+  "updated": "2026-12-10T09:36:36Z",
   "plugins": [
     {
       "id": "steam",
@@ -208,6 +208,27 @@
         "hideout"
       ],
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS4ieinkua0suihjOWKqCI+CiAgPHRpdGxlPuS4ieinkua0suihjOWKqDwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnLWRmIiB4MT0iMCIgeTE9IjAiIHgyPSI0OCIgeTI9IjQ4IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxMGI5ODEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwNTk2NjkiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDY0ZTNiIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHJ4PSIxMiIgZmlsbD0idXJsKCNiZy1kZikiLz4KICA8cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjQ3IiByeD0iMTEuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+CiAgPHBhdGggZD0iTTI0IDEwLjUgMzggMzUuNUgxMEwyNCAxMC41WiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yNCAxOSAzMS4yIDMxLjhIMTYuOEwyNCAxOVoiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iLjI0Ii8+CiAgPGNpcmNsZSBjeD0iMjQiIGN5PSIyNy41IiByPSIyLjYiIGZpbGw9IiNmZmZmZmYiLz4KPC9zdmc+Cg=="
+    },
+    {
+      "id": "openrgb",
+      "name": "OpenRGB 全桌面灯效",
+      "description": "纯用户态连接本机 OpenRGB SDK 服务，统一控制键鼠、主板、内存、机箱风扇、灯带与耳机架 RGB 灯光，支持一键调色、灯效切换、Profile 加载、全桌面熄灯与游戏高光闪光联动",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/openrgb",
+      "repo": "https://github.com/l1veIn/kotone-plugin-openrgb",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-openrgb",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-openrgb/releases/download/v0.2.0/openrgb-0.2.0.zip",
+      "sha256": "0f057997a73c43b619c003d575a5d2878f09897388348a3d599536ffefcf1940",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": [
+        "openrgb",
+        "rgb",
+        "lighting",
+        "ambient",
+        "peripheral"
+      ],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik9wZW5SR0Ig5YWo5qGM6Z2i54Gv5pWIIj4KICA8dGl0bGU+T3BlblJHQiDlhajmoYzpnaLnga/mlYg8L3RpdGxlPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJiZy1yZ2IiIHgxPSIwIiB5MT0iMCIgeDI9IjQ4IiB5Mj0iNDgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzFlMjIzNSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iIzE1MTgyOSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwZjEyMjAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InJpbmctcmdiIiB4MT0iMTAiIHkxPSIxMCIgeDI9IjM4IiB5Mj0iMzgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2ZmNGQ2ZCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjM1JSIgc3RvcC1jb2xvcj0iI2ZmZDE2NiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjY4JSIgc3RvcC1jb2xvcj0iIzAwZTVmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNhODU1ZjciLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnLXJnYikiLz4KICA8cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjQ3IiByeD0iMTEuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+CiAgPGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMTMuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3JpbmctcmdiKSIgc3Ryb2tlLXdpZHRoPSI0LjIiLz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSI1IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9Ii45MiIvPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iMTAuNSIgcj0iMi40IiBmaWxsPSIjZmY0ZDZkIi8+CiAgPGNpcmNsZSBjeD0iMzUuNyIgY3k9IjMwLjgiIHI9IjIuNCIgZmlsbD0iIzAwZTVmZiIvPgogIDxjaXJjbGUgY3g9IjEyLjMiIGN5PSIzMC44IiByPSIyLjQiIGZpbGw9IiNhODU1ZjciLz4KPC9zdmc+"
     }
   ]
 }
