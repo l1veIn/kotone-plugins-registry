@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-08T11:28:50Z",
+  "updated": "2026-12-10T06:22:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -154,9 +154,9 @@
       "npm": "@kotone-plugins/rig-check",
       "repo": "https://github.com/l1veIn/kotone-plugin-rig-check",
       "homepage": "https://github.com/l1veIn/kotone-plugin-rig-check",
-      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-rig-check/releases/download/v0.2.0/rig-check-0.2.0.zip",
-      "sha256": "1ad066626843016154363d770eac11607949659d54462345f177ac3d25077e80",
-      "version": "0.2.0",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-rig-check/releases/download/v0.2.1/rig-check-0.2.1.zip",
+      "sha256": "96a260a1b5c1d8448ea3a37746fb01ab51279d69b092b59f7a1b560060e01c0e",
+      "version": "0.2.1",
       "kotone": ">=0.2",
       "tags": [
         "diagnostics",
