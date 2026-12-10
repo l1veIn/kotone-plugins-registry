@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T06:36:00Z",
+  "updated": "2026-12-10T09:02:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -85,14 +85,14 @@
     {
       "id": "peripheral-battery",
       "name": "无线外设电量",
-      "description": "纯用户态监测无线鼠标、耳机、手柄（Xbox / DualSense / DualShock 4）、蓝牙设备与系统电池电量，提供低电量提醒与赛后充电提示",
+      "description": "纯用户态监测多品牌无线鼠标、键盘、耳机与手柄电量（罗技 HID++、迈从 MCHOSE、ATK/VXE/VGN Compx 公版、雷蛇、赛睿、海盗船、HyperX/Glorious、Xbox/DualSense/Switch Pro、蓝牙与系统电池），支持聊天内嵌电量卡片与左侧栏迷你电量条",
       "author": "l1veIn",
       "npm": "@kotone-plugins/peripheral-battery",
       "repo": "https://github.com/l1veIn/kotone-plugin-peripheral-battery",
       "homepage": "https://github.com/l1veIn/kotone-plugin-peripheral-battery",
-      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-peripheral-battery/releases/download/v0.2.0/peripheral-battery-0.2.0.zip",
-      "sha256": "d9b0fcb68bc41989c5e25f74a4ef5a22e316a1ae6e0d9f3feebafd82579fe14c",
-      "version": "0.2.0",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-peripheral-battery/releases/download/v0.2.1/peripheral-battery-0.2.1.zip",
+      "sha256": "2e82a9cb8b6206c1e12fb7e61aa3676d028185122829b93c4e0b7a636e6a95d8",
+      "version": "0.2.1",
       "kotone": ">=0.2",
       "tags": [
         "battery",
