@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="三角洲行动">
+  <title>三角洲行动</title>
+  <defs>
+    <linearGradient id="bg-df" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="55%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#bg-df)"/>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="11.5" fill="none" stroke="#fff" stroke-opacity=".18"/>
+  <path d="M24 10.5 38 35.5H10L24 10.5Z" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M24 19 31.2 31.8H16.8L24 19Z" fill="#ffffff" fill-opacity=".24"/>
+  <circle cx="24" cy="27.5" r="2.6" fill="#ffffff"/>
+</svg>

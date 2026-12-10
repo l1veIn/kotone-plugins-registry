@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T06:22:00Z",
+  "updated": "2026-12-10T06:36:00Z",
   "plugins": [
     {
       "id": "steam",
@@ -187,6 +187,27 @@
         "ai"
       ],
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkpldiDlhrPnrZblvJXmk44iPgogIDx0aXRsZT5KZXYg5Yaz562W5byV5pOOPC90aXRsZT4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmctamV2IiB4MT0iMCIgeTE9IjAiIHgyPSI0OCIgeTI9IjQ4IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiM4YjVjZjYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiM2ZDI4ZDkiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNGMxZDk1Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHJ4PSIxMiIgZmlsbD0idXJsKCNiZy1qZXYpIi8+CiAgPHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI0NyIgaGVpZ2h0PSI0NyIgcng9IjExLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iMjQiIHI9IjEzLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1kYXNoYXJyYXk9IjI4IDEwIi8+CiAgPHBhdGggZD0iTTI0IDEzLjVjMS41IDYuOCAzLjcgOSAxMC41IDEwLjUtNi44IDEuNS05IDMuNy0xMC41IDEwLjUtMS41LTYuOC0zLjctOS0xMC41LTEwLjUgNi44LTEuNSA5LTMuNyAxMC41LTEwLjVaIiBmaWxsPSIjZmZmZmZmIi8+CiAgPGNpcmNsZSBjeD0iMzQuNSIgY3k9IjE0IiByPSIyLjIiIGZpbGw9IiNjNGI1ZmQiLz4KICA8Y2lyY2xlIGN4PSIxMy41IiBjeT0iMzQiIHI9IjEuOCIgZmlsbD0iI2M0YjVmZCIvPgo8L3N2Zz4="
+    },
+    {
+      "id": "delta-force",
+      "name": "三角洲行动",
+      "description": "每日六图密码门、交易行物价与单格价值/钥匙卡单次成本、特勤处扣税净小时利润与免登录 4 槽位收菜倒计时、弹药穿甲 TTK、地图撤离速查与个人撤离收益复盘（零读内存、零截屏、战时静默）",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/delta-force",
+      "repo": "https://github.com/l1veIn/kotone-plugin-delta-force",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-delta-force",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-delta-force/releases/download/v0.2.0/delta-force-0.2.0.zip",
+      "sha256": "3bbfd813c7c5e37b83eda8bc1f24b787e4dab7de7a51f11e1e905b13ee2b39e2",
+      "version": "0.2.0",
+      "kotone": ">=0.2",
+      "tags": [
+        "delta-force",
+        "game",
+        "fps",
+        "extraction",
+        "hideout"
+      ],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS4ieinkua0suihjOWKqCI+CiAgPHRpdGxlPuS4ieinkua0suihjOWKqDwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnLWRmIiB4MT0iMCIgeTE9IjAiIHgyPSI0OCIgeTI9IjQ4IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxMGI5ODEiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMwNTk2NjkiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDY0ZTNiIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHJ4PSIxMiIgZmlsbD0idXJsKCNiZy1kZikiLz4KICA8cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjQ3IiByeD0iMTEuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+CiAgPHBhdGggZD0iTTI0IDEwLjUgMzggMzUuNUgxMEwyNCAxMC41WiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yNCAxOSAzMS4yIDMxLjhIMTYuOEwyNCAxOVoiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iLjI0Ii8+CiAgPGNpcmNsZSBjeD0iMjQiIGN5PSIyNy41IiByPSIyLjYiIGZpbGw9IiNmZmZmZmYiLz4KPC9zdmc+Cg=="
     }
   ]
 }
