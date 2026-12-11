@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T11:27:00Z",
+  "updated": "2026-12-11T09:33:29Z",
   "plugins": [
     {
       "id": "steam",
@@ -229,6 +229,27 @@
         "peripheral"
       ],
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik9wZW5SR0Ig5YWo5qGM6Z2i54Gv5pWIIj4KICA8dGl0bGU+T3BlblJHQiDlhajmoYzpnaLnga/mlYg8L3RpdGxlPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJiZy1yZ2IiIHgxPSIwIiB5MT0iMCIgeDI9IjQ4IiB5Mj0iNDgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzFlMjIzNSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iIzE1MTgyOSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwZjEyMjAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InJpbmctcmdiIiB4MT0iMTAiIHkxPSIxMCIgeDI9IjM4IiB5Mj0iMzgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2ZmNGQ2ZCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjM1JSIgc3RvcC1jb2xvcj0iI2ZmZDE2NiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjY4JSIgc3RvcC1jb2xvcj0iIzAwZTVmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNhODU1ZjciLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnLXJnYikiLz4KICA8cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjQ3IiByeD0iMTEuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+CiAgPGNpcmNsZSBjeD0iMjQiIGN5PSIyNCIgcj0iMTMuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3JpbmctcmdiKSIgc3Ryb2tlLXdpZHRoPSI0LjIiLz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSI1IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9Ii45MiIvPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iMTAuNSIgcj0iMi40IiBmaWxsPSIjZmY0ZDZkIi8+CiAgPGNpcmNsZSBjeD0iMzUuNyIgY3k9IjMwLjgiIHI9IjIuNCIgZmlsbD0iIzAwZTVmZiIvPgogIDxjaXJjbGUgY3g9IjEyLjMiIGN5PSIzMC44IiByPSIyLjQiIGZpbGw9IiNhODU1ZjciLz4KPC9zdmc+"
+    },
+    {
+      "id": "tft",
+      "name": "云顶之弈",
+      "description": "纯用户态云顶之弈桌面副驾：动态同步当前赛季官方棋子/装备/羁绊/强化符文与主流阵容，一键直写游戏小队规划器并高亮商店目标牌，支持散件合装反查、强化符文契合分析与近期云顶战绩复盘",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/tft",
+      "repo": "https://github.com/l1veIn/kotone-plugin-tft",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-tft",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-tft/releases/download/v0.1.0/tft-0.1.0.zip",
+      "sha256": "cb612a9666915e63c9e05e8de9d726f7cb0ab50e75aa32fdf6fdb0508731605e",
+      "version": "0.1.0",
+      "kotone": ">=0.2",
+      "tags": [
+        "tft",
+        "lol",
+        "game",
+        "autobattler",
+        "team-planner"
+      ],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS6kemhtuS5i+W8iCI+PHRpdGxlPuS6kemhtuS5i+W8iDwvdGl0bGU+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZy10ZnQiIHgxPSIwIiB5MT0iMCIgeDI9IjQ4IiB5Mj0iNDgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMWUyOTNiIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNzIwMzMiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwZjE3MmEiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZC10ZnQiIHgxPSIxMCIgeTE9IjEwIiB4Mj0iMzgiIHkyPSIzOCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZGU2OGEiLz48c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iI2Y1OWUwYiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2Q5NzcwNiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnLXRmdCkiLz48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjQ3IiByeD0iMTEuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHBvbHlnb24gcG9pbnRzPSIyNCw5IDM2LDE2IDM2LDMyIDI0LDM5IDEyLDMyIDEyLDE2IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZ29sZC10ZnQpIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMjQsMTUgMzEsMTkgMzEsMjkgMjQsMzMgMTcsMjkgMTcsMTkiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iLjIyIi8+PHBhdGggZD0iTTI0IDE3LjUgMjYgMjJsNC41IDItNC41IDItMiA0LjUtMi00LjUtNC41LTIgNC41LTIgMi00LjVaIiBmaWxsPSIjZmRlNjhhIi8+PC9zdmc+"
     }
   ]
 }
