@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T09:33:29Z",
+  "updated": "2026-12-12T10:54:06Z",
   "plugins": [
     {
       "id": "steam",
@@ -250,6 +250,44 @@
         "team-planner"
       ],
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS6kemhtuS5i+W8iCI+PHRpdGxlPuS6kemhtuS5i+W8iDwvdGl0bGU+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZy10ZnQiIHgxPSIwIiB5MT0iMCIgeDI9IjQ4IiB5Mj0iNDgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMWUyOTNiIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNzIwMzMiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwZjE3MmEiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZC10ZnQiIHgxPSIxMCIgeTE9IjEwIiB4Mj0iMzgiIHkyPSIzOCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZGU2OGEiLz48c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iI2Y1OWUwYiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2Q5NzcwNiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnLXRmdCkiLz48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjQ3IiByeD0iMTEuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHBvbHlnb24gcG9pbnRzPSIyNCw5IDM2LDE2IDM2LDMyIDI0LDM5IDEyLDMyIDEyLDE2IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZ29sZC10ZnQpIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMjQsMTUgMzEsMTkgMzEsMjkgMjQsMzMgMTcsMjkgMTcsMTkiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iLjIyIi8+PHBhdGggZD0iTTI0IDE3LjUgMjYgMjJsNC41IDItNC41IDItMiA0LjUtMi00LjUtNC41LTIgNC41LTIgMi00LjVaIiBmaWxsPSIjZmRlNjhhIi8+PC9zdmc+"
+    }
+  ],
+  "officialPlugins": [
+    {
+      "id": "cs2",
+      "name": "CS2",
+      "description": "通过 Valve 官方 GSI 接收本机 CS2 对局数据，显示比分、回合和倒数提醒。",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/cs2",
+      "repo": "https://github.com/l1veIn/kotone-plugin-cs2",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-cs2",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-cs2/releases/download/v0.2.0/cs2-0.2.0.zip",
+      "sha256": "ae9aabe04cf6ccba910658c438c3fbceb317722221bf2d20c81cdde3f7b3139a",
+      "version": "0.2.0",
+      "kotone": ">=0.2.4",
+      "tags": [
+        "cs2",
+        "game"
+      ],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkNTMiI+CiAgPHRpdGxlPkNTMjwvdGl0bGU+CiAgPCEtLSBLb3RvbmUg5Y6f5Yib77ya5LiA5Liq5YeG5pif5ZKM5LiA5ZyI5YCS5pWw77yI5LiN55SoIFZhbHZlIOeahOWVhuagh++8ieOAgiAtLT4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHJ4PSIxMiIgZmlsbD0iI2I0NTMwOSIvPgogIDxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iNDciIGhlaWdodD0iNDciIHJ4PSIxMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTQiLz4KICA8Y2lyY2xlIGN4PSIyNCIgY3k9IjI0IiByPSIxMi41IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPHBhdGggZD0iTTI0IDExLjVhMTIuNSAxMi41IDAgMCAxIDEyLjUgMTIuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTI0IDE1djVNMjQgMjh2NU0xNSAyNGg1TTI4IDI0aDUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjI0IiBjeT0iMjQiIHI9IjEuOCIgZmlsbD0iI2ZmZiIvPgo8L3N2Zz4K"
+    },
+    {
+      "id": "genshin",
+      "name": "原神",
+      "description": "连接本机 BetterGI，查看配置、启动任务并在聊天里显示进度。",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/genshin",
+      "repo": "https://github.com/l1veIn/kotone-plugin-genshin",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-genshin",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-genshin/releases/download/v0.2.0/genshin-0.2.0.zip",
+      "sha256": "364d2cdfd0fdd189102d91bac7986c149c8ec953787ed52d1629332a7239b23a",
+      "version": "0.2.0",
+      "kotone": ">=0.2.4",
+      "tags": [
+        "genshin",
+        "game"
+      ],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuWOn+elniI+CiAgPHRpdGxlPuWOn+elnjwvdGl0bGU+CiAgPCEtLSBLb3RvbmUg5Y6f5Yib77yI5LiN55So57Gz5ZOI5ri444CBQmV0dGVyR0kg55qE5ZWG5qCH77yJ77ya5LiA5aSn5LiA5bCP5Lik6aKX5Zub6KeS5pif77yM5aSW6Z2i5LiA5ZyI6KGo56S64oCc5pu/5L2g6LeR5LiA5ZyI5pel5bi44oCd44CCIC0tPgogIDxyZWN0IHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjEyIiBmaWxsPSIjYTE2MjFhIi8+CiAgPHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI0NyIgaGVpZ2h0PSI0NyIgcng9IjExLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xNCIvPgogIDxwYXRoIGQ9Ik0zNi41IDE3LjVBMTQgMTQgMCAxIDAgMzggMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii41NSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0zOC42IDEzLjZsLjQgNC42LTQuNS0uOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjU1IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTIyIDEzYy45IDUuMyAzLjEgNy42IDguNCA4LjUtNS4zLjktNy41IDMuMi04LjQgOC41LS45LTUuMy0zLjEtNy42LTguNC04LjUgNS4zLS45IDcuNS0zLjIgOC40LTguNXoiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNMzAuNSAyNy41Yy40IDIuMyAxLjQgMy4zIDMuNyAzLjctMi4zLjQtMy4zIDEuNC0zLjcgMy43LS40LTIuMy0xLjQtMy4zLTMuNy0zLjcgMi4zLS40IDMuMy0xLjQgMy43LTMuN3oiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjg1Ii8+Cjwvc3ZnPgo="
     }
   ]
 }
