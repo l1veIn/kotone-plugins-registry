@@ -1,0 +1,206 @@
+name: Validate Registry PR
+
+on:
+  pull_request:
+    paths:
+      - "registry.json"
+      - ".github/workflows/validate-pr.yml"
+  push:
+    branches: [main]
+    paths:
+      - "registry.json"
+      - ".github/workflows/validate-pr.yml"
+  workflow_dispatch:
+    inputs:
+      verify_all_zips:
+        description: "Download and verify every plugin ZIP in registry.json"
+        required: false
+        default: "false"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate registry.json & Release ZIPs
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run registry validator
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_REF: ${{ github.base_ref }}
+          VERIFY_ALL: ${{ github.event.inputs.verify_all_zips || 'false' }}
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import io
+          import json
+          import os
+          import re
+          import subprocess
+          import sys
+          import tomllib
+          import urllib.request
+          import zipfile
+
+          ID_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]{0,30}[a-z0-9])?$")
+          SHA_RE = re.compile(r"^[0-9a-f]{64}$")
+          SEMVER_RE = re.compile(r"^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$")
+          RESERVED_IDS = {
+              "kotone", "game", "state", "config", "output", "overlay", "input",
+              "screen", "secret", "source", "skill", "automation", "plugin",
+              "game-library", "voice-input", "game-voice", "music", "interpreter",
+              "lol", "cs2", "genshin",
+          }
+
+          def load_json(text: str, label: str) -> dict:
+              try:
+                  obj = json.loads(text)
+              except Exception as exc:
+                  raise SystemExit(f"✗ {label} 不是合法 JSON：{exc}")
+              if not isinstance(obj, dict):
+                  raise SystemExit(f"✗ {label} 顶层必须是 JSON 对象")
+              return obj
+
+          with open("registry.json", "r", encoding="utf-8") as f:
+              head_reg = load_json(f.read(), "registry.json")
+
+          if head_reg.get("version") != 1:
+              raise SystemExit("✗ registry.json: version 必须为 1")
+          if not isinstance(head_reg.get("updated"), str) or not head_reg["updated"].strip():
+              raise SystemExit("✗ registry.json: 缺少 updated 时间戳")
+
+          plugins = head_reg.get("plugins")
+          official = head_reg.get("officialPlugins", [])
+          if not isinstance(plugins, list) or not isinstance(official, list):
+              raise SystemExit("✗ registry.json: plugins 和 officialPlugins 必须是数组")
+
+          official_ids = {item.get("id") for item in official if isinstance(item, dict)}
+
+          base_plugins_by_id = {}
+          event_name = os.environ.get("EVENT_NAME", "")
+          base_ref = os.environ.get("BASE_REF", "")
+          if event_name == "pull_request" and base_ref:
+              res = subprocess.run(
+                  ["git", "show", f"origin/{base_ref}:registry.json"],
+                  capture_output=True,
+                  text=True,
+                  check=False,
+              )
+              if res.returncode == 0:
+                  base_reg = load_json(res.stdout, f"origin/{base_ref}:registry.json")
+                  if base_reg.get("officialPlugins", []) != official:
+                      raise SystemExit(
+                          "✗ 检测到修改了 officialPlugins：该数组仅限 Kotone 官方签名独立插件使用，社区 PR 请勿修改。"
+                      )
+                  for item in base_reg.get("plugins", []):
+                      if isinstance(item, dict) and isinstance(item.get("id"), str):
+                          base_plugins_by_id[item["id"]] = item
+                  print("✓ officialPlugins 未被篡改")
+
+          seen_ids = set()
+          changed_entries = []
+          required_fields = ("id", "name", "description", "author", "repo", "version", "kotone", "latestZipUrl", "sha256", "tags")
+
+          for idx, entry in enumerate(plugins):
+              if not isinstance(entry, dict):
+                  raise SystemExit(f"✗ plugins[{idx}] 必须是对象")
+              for field in required_fields:
+                  if field not in entry:
+                      raise SystemExit(f"✗ plugins[{idx}] 缺少必填字段 '{field}'")
+              pid = entry["id"]
+              if not isinstance(pid, str) or not ID_RE.match(pid):
+                  raise SystemExit(f"✗ plugins[{idx}].id '{pid}' 格式不合法")
+              if pid in seen_ids:
+                  raise SystemExit(f"✗ plugins[{idx}].id '{pid}' 重复")
+              seen_ids.add(pid)
+              if pid in RESERVED_IDS or pid in official_ids:
+                  raise SystemExit(f"✗ plugins[{idx}].id '{pid}' 为保留或官方 ID，不可放入 plugins")
+              if not isinstance(entry["version"], str) or not SEMVER_RE.match(entry["version"]):
+                  raise SystemExit(f"✗ plugins[{idx}].version '{entry['version']}' 不是合法 semver")
+              if not isinstance(entry["sha256"], str) or not SHA_RE.match(entry["sha256"]):
+                  raise SystemExit(f"✗ plugins[{idx}].sha256 必须为 64 位小写十六进制")
+              zip_url = entry["latestZipUrl"]
+              if not isinstance(zip_url, str) or not zip_url.startswith("https://") or not zip_url.endswith(".zip"):
+                  raise SystemExit(f"✗ plugins[{idx}].latestZipUrl 必须为 https:// 开头的 .zip 链接")
+              if not isinstance(entry["repo"], str) or not entry["repo"].startswith("https://"):
+                  raise SystemExit(f"✗ plugins[{idx}].repo 必须为 https:// 链接")
+              if not isinstance(entry["tags"], list) or not all(isinstance(t, str) and t.strip() for t in entry["tags"]):
+                  raise SystemExit(f"✗ plugins[{idx}].tags 必须为非空字符串数组")
+              icon = entry.get("icon")
+              if icon is not None and (not isinstance(icon, str) or not icon.startswith("data:image/svg+xml;base64,")):
+                  raise SystemExit(f"✗ plugins[{idx}].icon 必须为 data:image/svg+xml;base64,... 格式")
+
+              if event_name == "pull_request" and base_plugins_by_id.get(pid) != entry:
+                  changed_entries.append(entry)
+
+          print(f"✓ registry.json 结构与 {len(plugins)} 条插件字段校验通过")
+
+          verify_targets = plugins if os.environ.get("VERIFY_ALL") == "true" else changed_entries
+          if not verify_targets:
+              print("✓ 本次无新增或变更的插件条目，跳过远程 ZIP 下载校验")
+              sys.exit(0)
+
+          for entry in verify_targets:
+              pid = entry["id"]
+              ver = entry["version"]
+              url = entry["latestZipUrl"]
+              expected_sha = entry["sha256"]
+              print(f"→ 下载并核验 {pid} v{ver}: {url}")
+              req = urllib.request.Request(url, headers={"User-Agent": "kotone-registry-validator/1.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as resp:
+                      blob = resp.read()
+              except Exception as exc:
+                  raise SystemExit(f"✗ 下载 {url} 失败：{exc}")
+
+              actual_sha = hashlib.sha256(blob).hexdigest().lower()
+              if actual_sha != expected_sha:
+                  raise SystemExit(f"✗ {pid} SHA-256 不匹配：索引={expected_sha}，实际={actual_sha}")
+
+              try:
+                  zf = zipfile.ZipFile(io.BytesIO(blob))
+              except Exception as exc:
+                  raise SystemExit(f"✗ {pid} 不是有效 ZIP 压缩包：{exc}")
+
+              with zf:
+                  names = zf.namelist()
+                  if "plugin.toml" not in names:
+                      raise SystemExit(
+                          f"✗ {pid} ZIP 根目录缺少 plugin.toml（请确认没有多套一层父目录）。当前条目示例：{names[:8]}"
+                      )
+                  for name in names:
+                      if "\\" in name:
+                          raise SystemExit(f"✗ {pid} ZIP 包含反斜杠路径 '{name}'，必须使用正斜杠 '/'")
+                      parts = name.split("/")
+                      if ".." in parts or name.startswith("/"):
+                          raise SystemExit(f"✗ {pid} ZIP 包含非法路径 '{name}'")
+                  if "kotone-signature.json" in names:
+                      raise SystemExit(f"✗ {pid} 社区插件压缩包不应包含 kotone-signature.json")
+
+                  manifest_bytes = zf.read("plugin.toml")
+                  try:
+                      manifest = tomllib.loads(manifest_bytes.decode("utf-8"))
+                  except Exception as exc:
+                      raise SystemExit(f"✗ {pid} 包内 plugin.toml 解析失败：{exc}")
+
+                  if manifest.get("manifest_version") != 2:
+                      raise SystemExit(f"✗ {pid} 包内 plugin.toml 的 manifest_version 必须为 2")
+                  if manifest.get("bridge_api") != 1:
+                      raise SystemExit(f"✗ {pid} 包内 plugin.toml 的 bridge_api 必须为 1")
+                  if manifest.get("id") != pid:
+                      raise SystemExit(f"✗ {pid} 包内 plugin.toml.id='{manifest.get('id')}' 与 registry.json 不一致")
+                  if manifest.get("version") != ver:
+                      raise SystemExit(f"✗ {pid} 包内 plugin.toml.version='{manifest.get('version')}' 与 registry.json 不一致")
+
+              print(f"✓ {pid} v{ver} ZIP 扁平结构、plugin.toml 与 SHA-256 核验全部通过（{len(names)} 个文件）")
+          PY
