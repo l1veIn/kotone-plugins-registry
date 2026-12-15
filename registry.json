@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T10:54:06Z",
+  "updated": "2026-12-15T07:53:03Z",
   "plugins": [
     {
       "id": "steam",
@@ -250,6 +250,27 @@
         "team-planner"
       ],
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuS6kemhtuS5i+W8iCI+PHRpdGxlPuS6kemhtuS5i+W8iDwvdGl0bGU+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZy10ZnQiIHgxPSIwIiB5MT0iMCIgeDI9IjQ4IiB5Mj0iNDgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMWUyOTNiIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNzIwMzMiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwZjE3MmEiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZC10ZnQiIHgxPSIxMCIgeTE9IjEwIiB4Mj0iMzgiIHkyPSIzOCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZGU2OGEiLz48c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iI2Y1OWUwYiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2Q5NzcwNiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnLXRmdCkiLz48cmVjdCB4PSIwLjUiIHk9IjAuNSIgd2lkdGg9IjQ3IiBoZWlnaHQ9IjQ3IiByeD0iMTEuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHBvbHlnb24gcG9pbnRzPSIyNCw5IDM2LDE2IDM2LDMyIDI0LDM5IDEyLDMyIDEyLDE2IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZ29sZC10ZnQpIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwb2x5Z29uIHBvaW50cz0iMjQsMTUgMzEsMTkgMzEsMjkgMjQsMzMgMTcsMjkgMTcsMTkiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iLjIyIi8+PHBhdGggZD0iTTI0IDE3LjUgMjYgMjJsNC41IDItNC41IDItMiA0LjUtMi00LjUtNC41LTIgNC41LTIgMi00LjVaIiBmaWxsPSIjZmRlNjhhIi8+PC9zdmc+"
+    },
+    {
+      "id": "trainer",
+      "name": "单机数值修改器",
+      "description": "纯用户态本地单机游戏数值修改器：内置网游与反作弊进程黑名单拦截、仅读写数据页、改前快照一键撤销、轻量定时锁值、对话式多步扫描与 .CT 地址表安全导入",
+      "author": "l1veIn",
+      "npm": "@kotone-plugins/trainer",
+      "repo": "https://github.com/l1veIn/kotone-plugin-trainer",
+      "homepage": "https://github.com/l1veIn/kotone-plugin-trainer",
+      "latestZipUrl": "https://github.com/l1veIn/kotone-plugin-trainer/releases/download/v0.1.0/trainer-0.1.0.zip",
+      "sha256": "d5d410fbd6598037fc204bd3f82e3853b1fad90f2715a028cca49e7ed38db758",
+      "version": "0.1.0",
+      "kotone": ">=0.2",
+      "tags": [
+        "trainer",
+        "singleplayer",
+        "memory",
+        "pointer",
+        "ct"
+      ],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuWNleacuuaVsOWAvOS/ruaUueWZqCI+CiAgPHRpdGxlPuWNleacuuaVsOWAvOS/ruaUueWZqDwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnLXRyYWluZXIiIHgxPSIwIiB5MT0iMCIgeDI9IjQ4IiB5Mj0iNDgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Y1OWUwYiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iI2Q5NzcwNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNiNDUzMDkiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnLXRyYWluZXIpIi8+CiAgPHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI0NyIgaGVpZ2h0PSI0NyIgcng9IjExLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPgogIDxwYXRoIGQ9Ik0xMiAxNmgyNE0xMiAyNGgyNE0xMiAzMmgyNCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utb3BhY2l0eT0iLjU1IiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMTkiIGN5PSIxNiIgcj0iMy42IiBmaWxsPSIjZmZmZmZmIi8+CiAgPGNpcmNsZSBjeD0iMzAiIGN5PSIyNCIgcj0iMy42IiBmaWxsPSIjZmZmZmZmIi8+CiAgPGNpcmNsZSBjeD0iMjIiIGN5PSIzMiIgcj0iMy42IiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPg=="
     }
   ],
   "officialPlugins": [
