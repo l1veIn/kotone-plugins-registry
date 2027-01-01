@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T07:53:03Z",
+  "updated": "2027-01-01T09:23:18Z",
   "plugins": [
     {
       "id": "steam",
@@ -271,6 +271,23 @@
         "ct"
       ],
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuWNleacuuaVsOWAvOS/ruaUueWZqCI+CiAgPHRpdGxlPuWNleacuuaVsOWAvOS/ruaUueWZqDwvdGl0bGU+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnLXRyYWluZXIiIHgxPSIwIiB5MT0iMCIgeDI9IjQ4IiB5Mj0iNDgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Y1OWUwYiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iI2Q5NzcwNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNiNDUzMDkiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnLXRyYWluZXIpIi8+CiAgPHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI0NyIgaGVpZ2h0PSI0NyIgcng9IjExLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPgogIDxwYXRoIGQ9Ik0xMiAxNmgyNE0xMiAyNGgyNE0xMiAzMmgyNCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utb3BhY2l0eT0iLjU1IiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMTkiIGN5PSIxNiIgcj0iMy42IiBmaWxsPSIjZmZmZmZmIi8+CiAgPGNpcmNsZSBjeD0iMzAiIGN5PSIyNCIgcj0iMy42IiBmaWxsPSIjZmZmZmZmIi8+CiAgPGNpcmNsZSBjeD0iMjIiIGN5PSIzMiIgcj0iMy42IiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPg=="
+    },
+    {
+      "id": "malzahar",
+      "name": "玛尔扎哈连接器",
+      "description": "打开独立的 Malzahar 客户端或访问官网下载入口。连接后可查询本局最高 MX 评分、个人攻略出装，确认后可加入黑名单。",
+      "author": "XiaoXiLe2023",
+      "repo": "https://github.com/XiaoXiLe2023/kotone-plugin-malzahar",
+      "homepage": "https://github.com/XiaoXiLe2023/kotone-plugin-malzahar",
+      "latestZipUrl": "https://github.com/XiaoXiLe2023/kotone-plugin-malzahar/releases/download/v0.2.0/malzahar-0.2.0.zip",
+      "sha256": "ecd4930eb758a9910460d14c13a82858a4401d61c151b97500147728a40ee9bd",
+      "version": "0.2.0",
+      "kotone": ">=0.2.4",
+      "tags": [
+        "game",
+        "utility"
+      ],
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTEiIGZpbGw9IiMyNjE5NDQiLz48cGF0aCBkPSJNOSAzNFYxNEwyNCAyOEwzOSAxNFYzNCIgc3Ryb2tlPSIjYzRiNWZkIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiLz48ZyBmaWxsPSIjNTJlOGQwIj48Y2lyY2xlIGN4PSI5IiBjeT0iMzQiIHI9IjQiLz48Y2lyY2xlIGN4PSIzOSIgY3k9IjM0IiByPSI0Ii8+PC9nPjwvc3ZnPg=="
     }
   ],
   "officialPlugins": [
